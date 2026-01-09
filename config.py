@@ -50,7 +50,7 @@ site_configuration = {
             'handlers_perflog': [
                 {
                     'type': 'httpjson',
-                    'url': '{your_azure_log_analytics_endpoint}',
+                    'url': '{URL_FROM_DEPLOYMENT}',
                     'level': 'info',
                     'debug': False,
                     'extra_headers': {'Authorization': f'Bearer {_get_token()}'},
