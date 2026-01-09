@@ -1,4 +1,4 @@
-# Azure Performance Logging in Reframe
+# Reframe Performance Logging in Azure
 
 A quick example of how to run reframe with the performance logs being pushed into Azure Log Analytics, just run the bicep and start testing!
 
