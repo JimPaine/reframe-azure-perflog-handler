@@ -1,10 +1,10 @@
-Deploy the bicep and capture the url from the output
-
 # Azure Performance Logging in Reframe
 
 A quick example of how to run reframe with the performance logs being pushed into Azure Log Analytics, just run the bicep and start testing!
 
 > Reframe-hpc seems to validate the auth at the start of the test rather than at the end, so there is a risk on long running tests that the token will expire, I am currently looking into this.
+
+Deploy the bicep and capture the url from the output
 
 ```bash
 principal_id=$(az ad signed-in-user show --query id -o tsv)
